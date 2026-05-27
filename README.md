@@ -1,7 +1,8 @@
 E-Commerce Store Analysis
 Description
 
-This repository contains a Power Bi dashboard of an E-commerce store to answer questions about the data. The insights of the dashboard can be found in the results.txt file. This repository can be used as a starting point for anyone who wants to learn how to use Power Bi to analyze data.
+This project contains a Power BI dashboard built for analyzing E-commerce store data.
+It provides insights into sales performance, customer behavior, and business trends.
 
 Screenshot:dashboard preview<img width="992" height="558" alt="246595953-5151c585-882b-4db4-b324-a8cc63256fb4" src="https://github.com/user-attachments/assets/1f878522-14e5-40b0-9c12-a3c5a8cd3936" />
 
