@@ -1,21 +1,18 @@
 E-Commerce Store Analysis
-Description: 
 
+Description: 
 This project contains a Power BI dashboard built for analyzing E-commerce store data.
 It provides insights into sales performance, customer behavior, and business trends.
 
 Screenshot:dashboard preview<img width="992" height="558" alt="246595953-5151c585-882b-4db4-b324-a8cc63256fb4" src="https://github.com/user-attachments/assets/1f878522-14e5-40b0-9c12-a3c5a8cd3936" />
 
 Installation: 
-
 To run this project on your machine you need to install Microsoft Power Bi.
 
 Tools: 
-
 Microsoft Power BI
 
 Project Learnings: 
-
 Created an interactive dashboard to track and analyze online sales data.
 Used complex parameters to drill down in worksheet and customization using filters and slicers.
 Created connections, joined new tables, did calculations to manipulate data, and enabled user-driven parameters for visualization.
